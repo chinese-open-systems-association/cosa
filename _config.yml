@@ -8,7 +8,7 @@
 #baseurl: ""
 
 # If you are building a GitHub project page then use these settings:
- url: "https://www.cosa.org.tw"
+ url: "https://pages.cosa.org.tw"
  baseurl: ""
 
 # Of course don't forget to change the username and projectname to YOUR username and project
@@ -32,7 +32,7 @@
     - 活動快訊: "eventlist"
     - 大事紀: "issue"
   
-  相簿: "https://www.cosa.org.tw/Gallery"
+  相簿: "https://pages.cosa.org.tw/Gallery"
 
   加入會員: "joinus"
 
